@@ -233,7 +233,7 @@ function showResult() {
 // ------------------------------
 // X共有
 // ------------------------------
-const pageURL = "https://example.com/ff14-pvp-test"; 
+const pageURL = "https://kanatakonata9-debug.github.io/ff14-pvp/"; 
 function tweetResult() {
   const top = scoreArray[0];
   const job = top.job;
@@ -263,4 +263,5 @@ function restart() {
 
 
 // 初期表示
+
 renderQuestion();
