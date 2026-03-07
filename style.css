@@ -1,0 +1,171 @@
+/* 全体 */
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  background: #0a0a0a;
+  color: #f5f5f5;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+/* 中央コンテナ */
+#app {
+  width: 700px;
+  background: rgba(20, 20, 20, 0.9);
+  border: 2px solid #bfa76f;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(255, 215, 128, 0.2);
+}
+
+/* 質問文 */
+.question {
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #bfa76f;
+  padding-bottom: 15px;
+  color: #ffe9b3;
+}
+
+/* 選択肢 */
+.choice {
+  background: rgba(40, 40, 40, 0.9);
+  border: 1px solid #6b5a35;
+  padding: 15px;
+  margin: 12px 0;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 1.2rem;
+}
+
+.choice:hover {
+  background: rgba(70, 60, 40, 0.9);
+  border-color: #d4b676;
+  box-shadow: 0 0 10px rgba(255, 215, 128, 0.3);
+}
+
+/* 結果画面 */
+.result {
+  font-size: 1.8rem;
+  text-align: center;
+  padding: 40px;
+  color: #ffe9b3;
+}
+
+.result strong {
+  font-size: 2.4rem;
+  color: #ffd27f;
+  text-shadow: 0 0 10px rgba(255, 215, 128, 0.4);
+}
+
+/* 進行状況 */
+.progress {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #ffd27f;
+  text-align: right;
+}
+
+/* 選択済みの選択肢 */
+.choice.selected {
+  background: rgba(120, 90, 40, 0.9);
+  border-color: #ffd27f;
+  box-shadow: 0 0 12px rgba(255, 215, 128, 0.4);
+}
+
+/* 戻るボタン */
+.back-btn {
+  margin-top: 25px;
+  padding: 10px 20px;
+  background: rgba(40, 40, 40, 0.9);
+  border: 1px solid #6b5a35;
+  color: #ffe9b3;
+  cursor: pointer;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  background: rgba(70, 60, 40, 0.9);
+  border-color: #d4b676;
+}
+
+/* 結果パネル（ジョブ紹介風） */
+.result-panel {
+  background: rgba(20, 20, 20, 0.92);
+  border: 3px solid #bfa76f;
+  padding: 40px;
+  margin-top: 20px;
+  box-shadow: 0 0 25px rgba(255, 215, 128, 0.25);
+  text-align: center;
+}
+
+/* ジョブ名 */
+.result-job {
+  font-size: 2.6rem;
+  color: #ffd27f;
+  margin-bottom: 20px;
+  text-shadow: 0 0 12px rgba(255, 215, 128, 0.4);
+  letter-spacing: 2px;
+}
+
+/* ジョブ説明文 */
+.result-desc {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: #f5f5f5;
+  margin-top: 10px;
+  white-space: pre-line;
+}
+
+/* 戻るボタン（結果画面用） */
+.restart-btn {
+  margin-top: 35px;
+  padding: 12px 25px;
+  background: rgba(40, 40, 40, 0.9);
+  border: 1px solid #6b5a35;
+  color: #ffe9b3;
+  cursor: pointer;
+  display: inline-block;
+  transition: 0.2s;
+  font-size: 1.2rem;
+}
+
+.restart-btn:hover {
+  background: rgba(70, 60, 40, 0.9);
+  border-color: #d4b676;
+}
+
+/* X共有ボタン（金装飾＋Xアイコン） */
+.tweet-btn {
+  margin-top: 30px;
+  padding: 14px 25px;
+  background: rgba(40, 40, 40, 0.9);
+  border: 2px solid #bfa76f;
+  color: #ffe9b3;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  /* 金色の淡い光 */
+  box-shadow: 0 0 12px rgba(255, 215, 128, 0.25);
+}
+
+.tweet-btn:hover {
+  background: rgba(70, 60, 40, 0.9);
+  border-color: #d4b676;
+  box-shadow: 0 0 18px rgba(255, 215, 128, 0.45);
+}
+
+/* Xアイコン */
+.tweet-btn img {
+  width: 22px;
+  height: 22px;
+  filter: drop-shadow(0 0 4px rgba(29, 155, 240, 0.6));
+}
